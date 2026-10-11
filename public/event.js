@@ -40,9 +40,9 @@ window.FUTUREBUILT_AGENDA = [
     "title": "Working Lunch"
   },
   {
-    "description": "Build the path from proposal to signed agreement to onboarding, including follow-up for quiet leads, the sales-to-operations handoff, and an owner onboarding checklist that runs itself.",
-    "time": "12:35 PM",
-    "title": "Layer Five — Convert & Onboard"
+    "description": "Get extraordinary control over finances by connecting Column Bank to your property management software and Aptly.",
+    "time": "12:25–1:10 PM",
+    "title": "Column Bank & the Financial Command Center"
   },
   {
     "description": "Move a single lead from anonymous visitor to funded door, then add a growth dashboard showing pipeline stage, source attribution, cost per door, and where leads are stalling.",
@@ -65,19 +65,14 @@ window.FUTUREBUILT_AGENDA = [
     "title": "Afternoon Break"
   },
   {
-    "description": "Surface renewal windows, residents at risk, offers sent versus accepted, and increases that never went out. Then connect the dashboard to automated outreach so it works the list for you.",
-    "time": "2:35 PM",
-    "title": "Build the Lease Renewals Dashboard"
+    "description": "Build lease renewal and operational dashboards that surface renewal windows, residents at risk, offers sent versus accepted, and the blind spots in your business. Connect your dashboards to automated outreach and adapt them with an Aptly engineer at your table.",
+    "time": "2:35–4:00 PM",
+    "title": "Dashboard Building"
   },
   {
-    "description": "Choose one blind spot in your business and build a dashboard for it with an Aptly engineer at your table. Start from a ready-to-clone template or build from scratch.",
-    "time": "3:15 PM",
-    "title": "Build Your Own Operational Dashboard"
-  },
-  {
-    "description": "Watch five customers share what they built, then choose the one thing you will finish in the next two weeks and set an office-hours cadence to keep it moving. The workshop concludes at 4:30 PM, with time to recharge before dinner and the reception.",
+    "description": "Choose the one thing you will finish in the next two weeks and set an office-hours cadence to keep it moving. The workshop concludes at 4:30 PM, with time to recharge before dinner and the reception.",
     "time": "4:00–4:30 PM",
-    "title": "Customer Demos & Your Monday Plan"
+    "title": "Your Monday Plan"
   },
   {
     "description": "Join the FutureBuilt community at General Admission Las Vegas for food and drinks. Continue the conversations and compare what everyone built.",
