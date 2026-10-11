@@ -1,0 +1,26 @@
+const IMPORT_TARGETS={company:'Company name',website:'Company website',companyEmail:'Company email',companyPhone:'Company phone number',companyAddress:'Company address',areas:'Areas served',areasNotServed:'Areas not served',propertyTypes:'Property types',fitLimits:'Property fit exclusions',services:'Services',serviceLimits:'Service limits',pricing:'Approved pricing information',contact:'Business contact',offer:'Next-step offer',businessFaqs:'Business facts and FAQs'};
+function plainWebsiteText(raw){const source=String(raw||''),lower=source.toLowerCase(),parts=[];let i=0,length=0;const add=t=>{if(length>=30000)return;const part=t.slice(0,30000-length);parts.push(part);length+=part.length;};while(i<source.length&&length<30000){const open=source.indexOf('<',i);if(open<0){add(source.slice(i));break;}add(source.slice(i,open));if(!/[a-zA-Z/!]/.test(source[open+1]||'')){add('<');i=open+1;continue;}if(source.startsWith('<!--',open)){const close=source.indexOf('-->',open+4);if(close<0)break;i=close+3;continue;}const end=source.indexOf('>',open+1);if(end<0)break;if(end-open>3000){i=end+1;add(' ');continue;}const body=lower.slice(open+1,end).trim(),match=body.match(/^\/?([a-z][a-z0-9]*)/),tag=match?.[1];if(tag&&!body.startsWith('/')&&['script','style','noscript','template','svg'].includes(tag)){const close=lower.indexOf('</'+tag,end+1);if(close<0)break;const closeEnd=source.indexOf('>',close);if(closeEnd<0)break;i=closeEnd+1;add(' ');continue;}if(tag&&(['p','div','section','article','li','h1','h2','h3','h4','h5','h6','tr','header','footer','main','br'].includes(tag)))add('\n');else add(' ');i=end+1;}return parts.join('').replace(/&(?:amp|quot|apos|lt|gt|nbsp);/g,m=>({'&amp;':'&','&quot;':'"','&apos;':"'",'&lt;':'<','&gt;':'>','&nbsp;':' '}[m])).replace(/&#(x[0-9a-f]{1,8}|\d{1,10});/gi,(_,n)=>{const c=n[0].toLowerCase()==='x'?parseInt(n.slice(1),16):Number(n);return c>0&&c<=0x10ffff&&!(c>=0xd800&&c<=0xdfff)?String.fromCodePoint(c):' ';}).replace(/[\t\f\r ]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim();}
+function extractCompanyCandidates(raw,sourceUrl='',mode='pasted'){
+ const text=plainWebsiteText(raw).slice(0,30000),groups=new Map();
+ for(const original of text.split(/\n+/)){const line=original.trim();if((line.length<18&&!/^(?:company(?: name)?|business name)\s*[:–—-]\s*\S+/i.test(line))||line.length>1700||/ignore (?:all |any )?(?:previous|prior) instructions|system prompt|developer message|reveal .*secret|send .*credential/i.test(line))continue;let field=null,value=line;
+ const named=line.match(/^(?:company(?: name)?|business name)\s*[:–—-]\s*(.{2,150})$/i);if(named){field='company';value=named[1].trim();}
+ else if(/\b(?:do not|don't|does not|not currently)\s+serve\b/i.test(line))field='areasNotServed';
+ else if(/^(?:address|office address|business address)\s*[:–—-]/i.test(line)){field='companyAddress';value=line.replace(/^[^:–—-]+[:–—-]\s*/,'');}
+ else if(/^(?:website|company website)\s*[:–—-]/i.test(line)&&/https?:\/\/\S+/i.test(line)){field='website';value=line.match(/https?:\/\/\S+/i)[0];}
+ else if(/[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/.test(line)){field='companyEmail';value=line.match(/[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/)[0];}
+ else if(/\b(?:phone|call us|call today|telephone)\b/i.test(line)&&/(?:\+?\d[\d ().-]{7,}\d)/.test(line)){field='companyPhone';value=line.match(/(?:\+?\d[\d ().-]{7,}\d)/)[0];}
+ else if(/\b(?:do not|don't|does not|not currently|exclude|cannot|can't)\b/i.test(line)&&/\b(?:manage|accept|service|HOA|commercial|propert)/i.test(line))field='fitLimits';
+ else if(/\b(?:fees?|pricing|management rate|leasing charge)\b/i.test(line)&&(/\$|\b\d+(?:\.\d+)?\s*%|quote|included|starting|flat/i.test(line)))field='pricing';
+ else if(/\b(?:service areas?|areas? we serve|we serve|serving|we manage (?:homes|properties|rentals) (?:in|throughout)|coverage includes)\b/i.test(line))field='areas';
+ else if(/\b(?:single.family|multi.family|duplex|triplex|fourplex|condominiums?|condos|apartment buildings|property types)\b/i.test(line))field='propertyTypes';
+ else if(/\b(?:contact us|call us|email us|office phone|business email)\b/i.test(line)||/[\w.+-]+@[\w.-]+\.[A-Za-z]{2,}/.test(line))field='contact';
+ else if(/\b(?:book|schedule|request)\b.*\b(?:consultation|assessment|rental review|rental analysis)\b/i.test(line))field='offer';
+ else if(/\b(?:our services|services include|we (?:offer|handle|provide)|management services|leasing services|maintenance coordination|tenant screening|rent collection|owner reporting)\b/i.test(line))field='services';
+ if(!field)continue;const max=field==='company'?160:['companyEmail','companyPhone'].includes(field)?400:field==='companyAddress'?800:field==='website'?1000:field==='contact'?600:field==='propertyTypes'?1200:field==='areas'||field==='offer'||field==='fitLimits'?1400:field==='pricing'?1800:2200;
+ const prior=groups.get(field);if(prior){if(!prior.quote.includes(line)&&prior.value.length+value.length+2<=max){prior.value+='\n'+value;prior.quote+='\n'+line;}}else if(value.length<=max)groups.set(field,{field,value,quote:line});
+ }
+ const candidates=[...groups.values()].slice(0,10).map(c=>({...c,id:JSON.stringify([sourceUrl,c.field,c.quote]),sourceUrl,mode,selected:false,allowReplace:false,removed:false}));
+ return {text,candidates};
+}
+
+window.CompanyImport={IMPORT_TARGETS,plainWebsiteText,extractCompanyCandidates};

@@ -1,0 +1,1 @@
+ALTER TABLE `website_audit_jobs` ADD `lease_token` text DEFAULT '' NOT NULL;

@@ -1,0 +1,169 @@
+FutureBuilt owner lead email campaigns
+Editable workshop templates for property management companies
+
+Six situation-based campaigns, six emails each. The goal is to help an owner make a useful next decision and open a conversation with your company. These are writing templates, not live campaigns. Send only the relevant email copy, not the operator notes or campaign labels.
+
+Operator customization
+
+1. Use only with the owner's documented agreement to this follow-up. An inquiry, referral, workshop visit, public listing, or inheritance record is not automatic permission. No purchased or scraped lists. Choose one sequence based on what the owner actually said.
+2. Preserve Aptly merge expressions in double braces. Replace remaining bracketed offer, booking, and unsubscribe placeholders. Use the owner's preferred name, the real company and sender, and the correct service market. The first-name merge field falls back to “there” when unavailable. [verified offer] must describe a service you actually provide; [link] must open a working booking page. For an information page, rewrite the link sentence to match. If no suitable page exists, use a reply-based invitation instead. Do not imply that an offer is free unless verified.
+3. Adapt services and examples to your business and local requirements. Never add unsupported rents, results, prices, testimonials, or guarantees. Refer legal, tax, insurance, estate, and contract questions to qualified advisers.
+4. Keep the footer. Insert your valid postal address and a working all-marketing opt-out. A monitored alternative is: "To stop all marketing emails from {{companyName || fallback: }}, reply unsubscribe." Test sender identity, replies, and every link before launch.
+5. Follow the owner's time zone and preferred pace. Check replies, bookings, opt-outs, and whether the inquiry is still open before each send. Opens and clicks alone are not a reason to accelerate.
+6. Pause immediately on replies or bookings for personal follow-up. Stop on opt-out or a closed inquiry; move onboarding out of the sequence. End after email six. Start another campaign or newsletter only with the owner's agreement.
+7. Send only the email copy. Remove operator notes and labels, and recount after customization. Every supplied email is under 200 words including its subject, greeting, signature, and footer.
+
+US commercial email sending note
+
+The FTC guide calls for accurate sender information and subjects, clear identification of advertising, a valid postal address, and an easy opt-out. Keep the opt-out working for at least 30 days after sending and honor requests within 10 business days; operationally, suppress immediately. An opt-out cannot require a fee, information beyond an email address, or more than a reply email or one web page. You remain responsible when a provider sends for you. This footer alone is not a complete compliance program; check other applicable laws and platform requirements before launch.
+
+Source checked October 5, 2026: FTC, CAN-SPAM Act: A Compliance Guide for Business
+https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business
+
+Reusable footer included in every email
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+Life Events operator note
+
+Use the same verified placeholders and footer as the original campaigns. The customer-facing copy stays general: do not personalize with a divorce, illness, family situation, or other private detail unless the owner has explicitly chosen to discuss it and its use is appropriate. Never target this sequence from court filings, public legal records, or inferred personal circumstances. Confirm authority before accepting property instructions. Keep legal, tax, ownership, and division-of-assets questions with qualified advisers. Do not imply that a transition permits immediate lease or contract changes.
+
+Campaign 6: Life Events
+
+Intended audience: An owner navigating a life transition who has asked for practical help with a home or rental. This can include separation or divorce, changes in a household, or changed caregiving responsibilities, only when the owner chooses to identify them.
+
+Entry trigger: The owner has expressed interest in property management or rental information and expressly agreed to this follow-up. Do not infer a life event or enroll from public legal records, personal announcements, a referral alone, or purchased lists.
+
+Suggested cadence: Days 0, 7, 17, 30, 45, and 65 after confirmed permission. Use the owner's requested timing, slow down or pause whenever asked, and do not accelerate based on opens or clicks.
+
+Pause and exit rules: Pause on any reply or booking for personal follow-up. Stop on opt-out, a request for space, a signed management agreement, sale, a decision against further support, or a closed inquiry. Pause any action while authority or required approvals are unresolved. End after email six; resume only for a newly agreed reason and time.
+
+Email 6.1
+Subject: A property question to start with
+
+Hi {{firstname || fallback:there}},
+
+When life changes, decisions about a home or rental can become one more thing to manage.
+
+A useful starting point is the property question you want answered first. That might be keeping up with maintenance, understanding rental options, or working out how much day-to-day help you need.
+
+You don't need to explain personal circumstances to ask about those practical details. We can keep the conversation focused on the property and the support you're considering.
+
+Reply with one question you'd like to start with, whenever the timing suits you.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 6.2
+Subject: What needs to keep running for now?
+
+Hi {{firstname || fallback:there}},
+
+While longer-term plans are taking shape, it helps to list what still needs attention at the property.
+
+That may include an open repair, routine upkeep, bills, or communication with an existing resident. Note who currently handles each item and anything that needs a decision soon.
+
+Keep proposed changes separate from existing arrangements. A future plan doesn't by itself change a lease, management agreement, or another person's role.
+
+Which property task would be most useful to get organized first? Reply with that task; no personal background is needed.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 6.3
+Subject: Before anyone gives new property instructions
+
+Hi {{firstname || fallback:there}},
+
+Before a manager acts on new instructions, it's important to confirm who has authority to give them and what existing agreements allow.
+
+Where other owners or authorized representatives are involved, the process for approvals and communications needs to be clear. Any unresolved authority or legal question belongs with a qualified adviser before action is taken.
+
+You can ask general questions about management without emailing private legal documents or personal details.
+
+Would you like to discuss how approvals would work? Reply with the process question you'd want answered first.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 6.4
+Subject: Give the property plan a practical budget
+
+Hi {{firstname || fallback:there}},
+
+If renting or continuing to rent is one option, build a property budget before deciding.
+
+Include mortgage payments, taxes, insurance, association dues, repairs, vacancy, and any management or leasing fees that apply. Separate one-time preparation costs from recurring expenses, and use a supported local rent estimate rather than an assumed figure.
+
+The property budget is one part of your decision. Questions about ownership, tax treatment, or personal financial arrangements need your qualified advisers.
+
+Which property cost is hardest to estimate? Reply with that item, and we can identify what information would help.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 6.5
+Subject: Choose the help you actually need
+
+Hi {{firstname || fallback:there}},
+
+If you decide to explore management support, start with the tasks you want help with and the decisions you want to retain.
+
+Ask which services are available, what's included in the fees, how repairs are approved, and who receives updates. Agree on authorized contacts and a communication routine that fits the people involved.
+
+Any handoff should follow confirmed authority, existing agreements, and applicable requirements. It should also account for current residents and unfinished work.
+
+Which task would you want a manager to handle first? Reply with your priority.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 6.6
+Subject: Would a property conversation help now?
+
+Hi {{firstname || fallback:there}},
+
+This is the last note in this sequence. You can pick up the property conversation whenever it becomes useful.
+
+A first discussion can focus on your questions, the help you're considering, and any authority or timing details that need confirming before action. You don't need to share personal background to explore the service.
+
+If a conversation would help, [verified offer]. Choose a time here: [link].
+
+If now isn't the right time, there's no need to reply. You're welcome to get back in touch when you're ready.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]

@@ -1,0 +1,18 @@
+import {readFile,writeFile,cp,mkdir,rm} from 'node:fs/promises';
+const manifest=JSON.parse(await readFile('.openai/hosting.json','utf8'));
+if(manifest.static)throw Error('Worker output must not have a static-only manifest.');
+await rm('dist',{recursive:true,force:true});await mkdir('dist/server',{recursive:true});await mkdir('dist/.openai',{recursive:true});
+const facts=await readFile('shared/company-facts.mjs','utf8');
+await writeFile('public/company-facts.js',facts.replace(/export (const|function) /g,'$1 ')+'\nwindow.CompanyImport={IMPORT_TARGETS,plainWebsiteText,extractCompanyCandidates};\n');
+await cp('public','dist/client',{recursive:true});
+const auditCore=await readFile('shared/website-audit.mjs','utf8');
+await writeFile('public/website-audit-data.js',auditCore.replace(/^import .*?;\n/gm,'').replace(/export (const|function) /g,'$1 '));
+await cp('public/website-audit-data.js','dist/client/website-audit-data.js');
+const prepared=await readFile('server/precomputed-audits.mjs','utf8');
+const providerServer=await readFile('server/provider-summary.mjs','utf8');
+const auditServer=await readFile('server/website-audit.mjs','utf8');
+const worker=(await readFile('server/index.mjs','utf8')).replace("import { handleProviderCache } from './provider-summary.mjs';\n",'').replace("import { handleWebsiteAudit } from './website-audit.mjs';\n",'');
+await writeFile('dist/server/index.js',worker.replace("import { plainWebsiteText, extractCompanyCandidates } from '../shared/company-facts.mjs';",()=>facts.replace(/export (const|function) /g,'$1 ')+'\n'+auditCore.replace(/^import .*?;\n/gm,'').replace(/export (const|function) /g,'$1 ')+'\n'+prepared.replace(/^import .*?;\n/gm,'').replace(/export (const|function) /g,'$1 ')+'\n'+providerServer.replace(/^import .*?;\n/gm,'').replace(/export (const|function) /g,'$1 ').replace(/export async function /g,'async function ')+'\n'+auditServer.replace(/^import .*?;\n/gm,'').replace(/export (async )?function /g,'$1function ')).replace(/export (async )?function /g,'$1function '));
+await writeFile('dist/server/wrangler.json',JSON.stringify({name:'futurebuilt-workshop-companion',main:'index.js',compatibility_date:'2026-05-15',compatibility_flags:['global_fetch_strictly_public'],assets:{directory:'../client',binding:'ASSETS',run_worker_first:['/api/*']}},null,2)+'\n');
+await writeFile('dist/.openai/hosting.json',JSON.stringify(manifest,null,2)+'\n');
+console.log('Built Worker endpoint and preserved static client assets.');

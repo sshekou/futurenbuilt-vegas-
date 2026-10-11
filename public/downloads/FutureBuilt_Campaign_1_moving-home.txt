@@ -1,0 +1,167 @@
+FutureBuilt owner lead email campaigns
+Editable workshop templates for property management companies
+
+Five situation-based campaigns, six emails each. The goal is to help an owner make a useful next decision and open a conversation with your company. These are writing templates, not live campaigns. Send only the relevant email copy, not the operator notes or campaign labels.
+
+Operator customization
+
+1. Use only with the owner's documented agreement to this follow-up. An inquiry, referral, workshop visit, public listing, or inheritance record is not automatic permission. No purchased or scraped lists. Choose one sequence based on what the owner actually said.
+2. Preserve Aptly merge expressions in double braces. Replace remaining bracketed offer, booking, and unsubscribe placeholders. Use the owner's preferred name, the real company and sender, and the correct service market. The first-name merge field falls back to “there” when unavailable. [verified offer] must describe a service you actually provide; [link] must open a working booking page. For an information page, rewrite the link sentence to match. If no suitable page exists, use a reply-based invitation instead. Do not imply that an offer is free unless verified.
+3. Adapt services and examples to your business and local requirements. Never add unsupported rents, results, prices, testimonials, or guarantees. Refer legal, tax, insurance, estate, and contract questions to qualified advisers.
+4. Keep the footer. Insert your valid postal address and a working all-marketing opt-out. A monitored alternative is: "To stop all marketing emails from {{companyName || fallback: }}, reply unsubscribe." Test sender identity, replies, and every link before launch.
+5. Follow the owner's time zone and preferred pace. Check replies, bookings, opt-outs, and whether the inquiry is still open before each send. Opens and clicks alone are not a reason to accelerate.
+6. Pause immediately on replies or bookings for personal follow-up. Stop on opt-out or a closed inquiry; move onboarding out of the sequence. End after email six. Start another campaign or newsletter only with the owner's agreement.
+7. Send only the email copy. Remove operator notes and labels, and recount after customization. Every supplied email is under 200 words including its subject, greeting, signature, and footer.
+
+US commercial email sending note
+
+The FTC guide calls for accurate sender information and subjects, clear identification of advertising, a valid postal address, and an easy opt-out. Keep the opt-out working for at least 30 days after sending and honor requests within 10 business days; operationally, suppress immediately. An opt-out cannot require a fee, information beyond an email address, or more than a reply email or one web page. You remain responsible when a provider sends for you. This footer alone is not a complete compliance program; check other applicable laws and platform requirements before launch.
+
+Source checked October 5, 2026: FTC, CAN-SPAM Act: A Compliance Guide for Business
+https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business
+
+Reusable footer included in every email
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+Campaign 1: Moving and keeping the former home
+
+Intended audience: An owner moving away who is considering renting out the home they have lived in.
+
+Entry trigger: The owner has requested rental or management information and agreed to this follow-up sequence. Confirm that keeping the home is an active option.
+
+Suggested cadence: Days 0, 3, 7, 12, 20, and 30 after confirmed permission. Adapt to the owner's stated move date without creating artificial urgency.
+
+Pause and exit rules: Pause on any reply or booking for personal follow-up. Stop on opt-out, a signed management agreement, sale, a decision not to rent, or a closed inquiry. If the move is postponed, agree on a new follow-up date rather than restarting automatically.
+
+Email 1.1
+Subject: Two dates to plan around before your move
+
+Hi {{firstname || fallback:there}},
+
+Keeping your home while moving starts with two dates: when you'll leave and when the property could be ready for a resident.
+
+Those may be different. Cleaning, repairs, photos, and showings need space on the calendar. A realistic gap helps you plan carrying costs without rushing the handover.
+
+Which dates are you working toward? A rough month is fine.
+
+Reply with your move window and one question about renting out {{Owner Leads 🔗["Address"] || fallback:your property}}. We can start there.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 1.2
+Subject: What would the rent actually need to cover?
+
+Hi {{firstname || fallback:there}},
+
+Before you build your moving budget around rental income, put the full cost picture beside a realistic rent estimate.
+
+Include the mortgage, taxes, insurance, association dues, management and leasing fees, maintenance, and an allowance for vacancy and larger repairs. Some costs arrive even when rent doesn't.
+
+Then ask whether the remaining cash flow fits your plans and reserves. An estimate is a starting point, not a promise.
+
+What's the biggest unknown in your budget? Reply with that one item, and we can discuss what information would help.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 1.3
+Subject: A useful walkthrough before you pack
+
+Hi {{firstname || fallback:there}},
+
+Try walking through your home with a fresh question: what would a resident need to use and maintain this space?
+
+Note anything that doesn't work reliably, keys and remotes to hand over, appliance instructions, and belongings you'll remove. Separate necessary repairs from cosmetic projects before spending.
+
+Ask the appropriate local professionals about rental safety requirements, and check any association restrictions before planning a listing.
+
+Which room or repair feels hardest to assess? Reply with a short description so we can make that the starting point.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 1.4
+Subject: Might you want to move back later?
+
+Hi {{firstname || fallback:there}},
+
+If there's a chance you'll move back, include that in the rental plan now.
+
+A lease creates commitments. Your preferred return date needs to be considered alongside lease terms, notice requirements, and local rules. Don't assume a resident can move out whenever your plans change.
+
+It's also worth asking your insurer, lender, and tax adviser what changes when your former home becomes a rental.
+
+Is returning a possibility, or are you thinking of keeping the home longer term? Reply with whichever is closest to your plan.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 1.5
+Subject: Who handles the house when you are away?
+
+Hi {{firstname || fallback:there}},
+
+Distance makes a clear operating plan especially useful.
+
+Before handing over keys, decide who takes maintenance calls, who can authorize work, what needs your approval, and how you'll hear about urgent issues. Ask what happens when that first contact is unavailable.
+
+Also agree on the updates you want: leasing progress, repair details, financial statements, or scheduled check-ins. Ask a prospective manager to explain the process in writing.
+
+Which part would you most want someone local to handle? Reply with your top priority.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 1.6
+Subject: Want to map out the handover?
+
+Hi {{firstname || fallback:there}},
+
+You don't need every detail settled to sketch the next step.
+
+A useful handover plan connects your move date, rental-readiness work, pricing review, and local point of contact. It should also show what you still need to confirm before the home is advertised.
+
+If that would help, [verified offer]. You can choose a time here: [link].
+
+This is the last email in this sequence. If your move is still taking shape, you're welcome to reply whenever you're ready to pick it back up.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+

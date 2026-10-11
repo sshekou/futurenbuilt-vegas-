@@ -1,0 +1,167 @@
+FutureBuilt owner lead email campaigns
+Editable workshop templates for property management companies
+
+Five situation-based campaigns, six emails each. The goal is to help an owner make a useful next decision and open a conversation with your company. These are writing templates, not live campaigns. Send only the relevant email copy, not the operator notes or campaign labels.
+
+Operator customization
+
+1. Use only with the owner's documented agreement to this follow-up. An inquiry, referral, workshop visit, public listing, or inheritance record is not automatic permission. No purchased or scraped lists. Choose one sequence based on what the owner actually said.
+2. Preserve Aptly merge expressions in double braces. Replace remaining bracketed offer, booking, and unsubscribe placeholders. Use the owner's preferred name, the real company and sender, and the correct service market. The first-name merge field falls back to “there” when unavailable. [verified offer] must describe a service you actually provide; [link] must open a working booking page. For an information page, rewrite the link sentence to match. If no suitable page exists, use a reply-based invitation instead. Do not imply that an offer is free unless verified.
+3. Adapt services and examples to your business and local requirements. Never add unsupported rents, results, prices, testimonials, or guarantees. Refer legal, tax, insurance, estate, and contract questions to qualified advisers.
+4. Keep the footer. Insert your valid postal address and a working all-marketing opt-out. A monitored alternative is: "To stop all marketing emails from {{companyName || fallback: }}, reply unsubscribe." Test sender identity, replies, and every link before launch.
+5. Follow the owner's time zone and preferred pace. Check replies, bookings, opt-outs, and whether the inquiry is still open before each send. Opens and clicks alone are not a reason to accelerate.
+6. Pause immediately on replies or bookings for personal follow-up. Stop on opt-out or a closed inquiry; move onboarding out of the sequence. End after email six. Start another campaign or newsletter only with the owner's agreement.
+7. Send only the email copy. Remove operator notes and labels, and recount after customization. Every supplied email is under 200 words including its subject, greeting, signature, and footer.
+
+US commercial email sending note
+
+The FTC guide calls for accurate sender information and subjects, clear identification of advertising, a valid postal address, and an easy opt-out. Keep the opt-out working for at least 30 days after sending and honor requests within 10 business days; operationally, suppress immediately. An opt-out cannot require a fee, information beyond an email address, or more than a reply email or one web page. You remain responsible when a provider sends for you. This footer alone is not a complete compliance program; check other applicable laws and platform requirements before launch.
+
+Source checked October 5, 2026: FTC, CAN-SPAM Act: A Compliance Guide for Business
+https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business
+
+Reusable footer included in every email
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+Campaign 3: Inherited home and time to understand the options
+
+Intended audience: Someone who has said they inherited a home and wants practical information about keeping, renting, or selling it.
+
+Entry trigger: The person has specifically requested property information and agreed to receive follow-up. Never enroll from probate records, an obituary, or a third-party referral without the recipient's permission.
+
+Suggested cadence: Days 0, 7, 17, 30, 45, and 65 after confirmed permission. Ask about preferred timing; use a slower pace or stop whenever requested.
+
+Pause and exit rules: Pause on any reply or booking. Stop on opt-out, a request for space, sale, signed management agreement, a decision against renting, or a closed inquiry. If authority or family decisions are unresolved, pause until the recipient asks to continue. Do not auto-restart.
+
+Email 3.1
+Subject: A starting point for the home you inherited
+
+Hi {{firstname || fallback:there}},
+
+An inherited home can bring practical questions alongside personal ones. You can begin with the question that feels most useful to you.
+
+Some owners want to understand the property's condition. Others want to compare keeping it, renting it, and selling it. Those conversations don't need to happen all at once.
+
+We'll keep these notes focused on the property and your options, without assuming which choice is right.
+
+If you'd like, reply with one question you'd like answered first. You can also tell me if another time would be better.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 3.2
+Subject: Before choosing a plan for the property
+
+Hi {{firstname || fallback:there}},
+
+One useful early step is knowing who can make decisions about the home.
+
+Ownership documents, estate arrangements, and other people's interests may affect who can approve repairs, sign agreements, or authorize a lease. A qualified adviser can help clarify that before anyone makes commitments.
+
+You don't need to send private estate documents by email to begin a general conversation about property management.
+
+Would a discussion of the practical steps be useful now, or would you prefer more time? A short reply is enough.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 3.3
+Subject: Getting a clear picture of the home
+
+Hi {{firstname || fallback:there}},
+
+Before estimating rental income, it helps to understand the home's current condition and occupancy.
+
+A property review can identify known repairs, maintenance needs, and questions for qualified inspectors. If someone is living there, their existing arrangements and rights need attention before any change is planned.
+
+If the home is empty, ask the insurer about coverage and any conditions for an unoccupied property. Keep notes on utilities and routine upkeep while decisions are pending.
+
+Reply with whichever you'd like to understand first: condition, occupancy, or ongoing upkeep.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 3.4
+Subject: Comparing options without rushing a choice
+
+Hi {{firstname || fallback:there}},
+
+Keeping, renting, and selling a home each raise different questions.
+
+Keeping it may suit a future use but brings ongoing costs. Renting involves preparation, responsibilities toward residents, and uncertain income and expenses. Selling has its own costs and timing considerations.
+
+A useful comparison includes the people involved, the cash each option needs, and how much responsibility you want to carry. Your legal and tax advisers can address the estate-specific details.
+
+Which option would you like to understand better? Reply with that one, and we can keep the conversation focused.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 3.5
+Subject: What would you want help managing?
+
+Hi {{firstname || fallback:there}},
+
+If renting remains an option, consider the work you would want to handle yourself and the work you'd prefer to delegate.
+
+That can include preparing the home, finding residents, handling maintenance requests, keeping records, and coordinating updates. When comparing managers, ask which services are included, which cost extra, and what decisions still need your approval.
+
+You can also ask how updates would reach any authorized co-owners.
+
+What's one responsibility you'd most want help with? Reply if that's a useful question to explore now.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
+Email 3.6
+Subject: Would a conversation be useful at this point?
+
+Hi {{firstname || fallback:there}},
+
+This is the last note in this sequence. I hope the questions have helped you make sense of the property's next steps.
+
+You don't need a final decision to ask about the practical side of renting. If you would find it useful, [verified offer]. You can choose a time here: [link].
+
+If the timing isn't right, there's no need to respond. You're welcome to get back in touch when you want to revisit it.
+
+Whatever the next step, the pace should fit your circumstances.
+
+{{activeUserName || fallback: }}
+{{companyName || fallback: }}
+
+Advertisement for {{companyName || fallback: }} property management services.
+{{companyAddress || fallback: }}
+Stop all marketing emails: [unsubscribe link]
+
+
